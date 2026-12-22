@@ -16,6 +16,18 @@ The project uses **Kestrel Logistics Group as a fictional logistics case study**
 
 **[Read the final SOC report](reports/Kestrel_SOC_Investigation_Report.pdf)** · **[View the source inventory](inventory/Kestrel_Log_Source_Inventory.xlsx)** · **[Read the SSH investigation](docs/ssh-investigation.md)**
 
+## Tier 1 SOC analyst case summary
+
+| Case | Evidence and disposition | Analyst decision |
+|---|---|---|
+| KLG-01 — Windows authentication | Six event 4625 records crossed the five-in-ten-minute rule; source 127.0.0.1, account NewUser. | Valid detection of an authorised lab test; no malicious incident established. |
+| KLG-02 — SSH correlation | One failed and one successful password outcome matched two separate Suricata connections. | Host evidence establishes outcomes; connection metadata corroborates, but does not prove compromise. |
+| KLG-03 — Network monitoring | Three controlled ICMP requests generated three alert records. | Expected lab traffic; no escalation required for this test. |
+
+[Read the Tier 1 case records and escalation criteria](docs/soc-triage-cases.md) · [Detection validation checklist](docs/reproduction-checklist.md) · [Evidence register](docs/evidence-register.md)
+
+These retrospective case records are based on the supplied lab evidence. They are not production tickets or evidence of an actual compromise.
+
 ## Lab architecture
 
 | VM | Lab IP | Role |
